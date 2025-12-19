@@ -1,0 +1,8 @@
+deimos = Planet(screen, (152, 126, 102), (512, 384), 2.5)
+phobos = Planet(screen, (113, 122, 139), (512, 384), 4)
+moon = Planet(screen, (128, 128, 128), (512, 384), 2.5)
+
+
+______
+
+
